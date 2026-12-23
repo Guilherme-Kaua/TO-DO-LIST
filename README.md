@@ -2,6 +2,16 @@
 
 Aplicação desktop em Java para gerenciar tarefas e eventos, com telas em Swing.
 
+## Screenshots
+
+![Tela principal do TO-DO-LIST com tarefas e eventos em Java/Swing](docs/screenshots/to-do-list-main.jpg)
+
+*Tela principal de tarefas e eventos em Java/Swing.*
+
+<img src="docs/screenshots/to-do-list-relatorio-pdf.jpg" alt="Relatório em PDF gerado pelo TO-DO-LIST" width="800">
+
+*Relatório exportado em PDF com iText.*
+
 ## O que o projeto faz
 
 - Cadastro e login de usuário
