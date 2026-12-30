@@ -1,5 +1,8 @@
 # TO-DO-LIST
 
+[![Build](https://github.com/Guilherme-Kaua/TO-DO-LIST/actions/workflows/build.yml/badge.svg)](https://github.com/Guilherme-Kaua/TO-DO-LIST/actions/workflows/build.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Aplicação desktop em Java para gerenciar tarefas e eventos, com telas em Swing.
 
 ## Screenshots
@@ -19,6 +22,17 @@ Aplicação desktop em Java para gerenciar tarefas e eventos, com telas em Swing
 - Geração de relatórios em PDF e planilhas
 - Envio de relatórios/mensagens por e-mail
 - Persistência de dados com JPA/Hibernate (H2), XML e JSON
+
+## Equipe e minha contribuição
+
+Projeto acadêmico desenvolvido em equipe de 3 integrantes no IFPB (`@Guilherme-Kaua`, `@GMSantos20` e `@JulioKennedyy`).
+
+**Minhas principais entregas no repositório:**
+- Configuração do Maven (`pom.xml`), `persistence.xml` e `JPAUtil` com **JPA/Hibernate + H2 Database**
+- Modelagem da entidade `SubTarefa`, ajustes de mapeamento (`@JoinColumn`) e lógica de negócio em `TarefaService`
+- Implementação completa dos métodos **CRUD** de `Tarefa` e `Evento` com JPA
+- Desenvolvimento e manutenção de `ManipuladorDeTarefas`, `ManipuladorDeEventos`, camada de `Persistencia` e ajustes em telas/relatórios
+- Estruturação do repositório, CI com GitHub Actions (build Maven) e documentação
 
 ## Tecnologias
 
