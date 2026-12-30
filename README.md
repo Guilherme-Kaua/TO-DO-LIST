@@ -14,30 +14,33 @@ Aplicação desktop em Java para gerenciar tarefas e eventos, com telas em Swing
 
 ## O que o projeto faz
 
-- Cadastro e login de usuário
-- Criação, edição e exclusão de tarefas
-- Cadastro de eventos
-- Geração de relatórios em PDF
-- Envio de mensagens por e-mail
-- Salvamento dos dados em arquivos XML
+- Criação, edição, busca e exclusão de tarefas e subtarefas
+- Cadastro e gerenciamento de eventos
+- Geração de relatórios em PDF e planilhas
+- Envio de relatórios/mensagens por e-mail
+- Persistência de dados com JPA/Hibernate (H2), XML e JSON
 
 ## Tecnologias
 
-- Java
-- Swing para as telas
-- Maven para dependências e build
-- XStream para salvar e ler os dados em XML
-- iText para gerar os relatórios em PDF
-- Jakarta Mail para o envio de e-mail
+- Java e Swing para a interface desktop
+- Maven para dependências e build (CI via GitHub Actions)
+- JPA / Hibernate e H2 Database para persistência relacional
+- XStream (XML) e Gson (JSON) para serialização local
+- iText para geração de relatórios em PDF
+- Jakarta Mail para envio de e-mails
 
 ## Estrutura
 
 ```
 Projeto/src/
-  Principais/   Usuario, Tarefa e Evento
-  CRUD/         manipuladores de tarefas e eventos
-  Importantes/  persistência em XML, relatórios e e-mail
-  Telas/        janelas Swing (login, menu, tarefas, eventos, relatórios)
+  Principais/    modelos de domínio (Tarefa, SubTarefa, Evento, DadosComuns)
+  CRUD/          manipuladores de tarefas e eventos
+  Services/      camada de serviço (TarefaService)
+  DAO_JPA/       DAOs, factory e proxies com JPA/Hibernate
+  Persistencia/  persistência em XML (XStream) e JSON (Gson)
+  Documentos/    geração de PDF, planilhas e envio de e-mail
+  Telas/         janelas Swing (menu, tarefas, eventos, relatórios, PDF e e-mail)
+  Utils/         configuração utilitária do JPA (JPAUtil)
 ```
 
 ## Como rodar
